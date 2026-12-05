@@ -1,0 +1,56 @@
+{
+  "frenchstream": {
+    "active": "https://french-stream.net",
+    "mirrors": [
+      "https://french-stream.net",
+      "https://french-stream.org",
+      "https://french-stream.re",
+      "https://french-stream.cx",
+      "https://frenchstream.biz"
+    ]
+  },
+  "dizinovelas": {
+    "active": "https://www.dizinovelas.com",
+    "mirrors": [
+      "https://www.dizinovelas.com",
+      "https://dizinovelas.com",
+      "https://www.dizinovelas.net",
+      "https://dizinovelas.org"
+    ]
+  },
+  "voirdrama": {
+    "active": "https://www.voirdrama.me",
+    "mirrors": [
+      "https://www.voirdrama.me",
+      "https://voirdrama.me",
+      "https://voirdrama.org",
+      "https://voirdrama.net"
+    ]
+  },
+  "openotaku": {
+    "active": "https://open-otaku.me",
+    "mirrors": [
+      "https://open-otaku.me",
+      "https://openotaku.me",
+      "https://open-otaku.net"
+    ]
+  },
+  "frembed": {
+    "active": "https://frembed.rest",
+    "mirrors": [
+      "https://frembed.rest",
+      "https://frembed.pics",
+      "https://frembed.pro",
+      "https://frembed.net"
+    ]
+  },
+  "anime_sama": {
+    "active": "https://anime-sama.fr",
+    "mirrors": [
+      "https://anime-sama.fr",
+      "https://anime-sama.me",
+      "https://anime-sama.org",
+      "https://anime-sama.co"
+    ]
+  }
+}
